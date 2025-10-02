@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .bg-color{
+            background: rgb(136, 136, 255);
+        }
+    </style>
+</head>
+<body>   
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <style>
+            .bg-color{
+                background: rgb(136, 136, 255);
+            }
+        </style>
+    </head>
+    <body>   
+        <table cellspacing="0" cellpadding="5px" border="0" class="">
+            <tr>
+                <td></td>
+                <td>Principal</td>
+                <td>Duration</td>
+                <td>Interest</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>$2000</td>
+                <td>10 month</td>
+                <td>2%</td>
+            </tr>
+            <th>No</th>
+            <th>Principal</th>
+            <th>Interest</th>
+            <th>Total</th>
+            <th>Piad date</th>
+            <script>
+                // Initial setup of variables for loan calculation
+                let day = "10", month = "5", year = "2025"; // date of payment
+                let captial = 2000;
+                let duration = 10;
+                let interest = 2;
+                let monthly_interest;
+                let monthly_principal = captial / duration;
+                let principal = 0;
+                let total_interest = 0;
+                let price = captial;
+                // Loop through each month of the loan duration
+                for(i = 1; i <= duration; i++){
+                    if(month > 12){    // Reset month and increment year if month exceeds 12
+                        month = 1;
+                        year++;
+                    }
+                    price -= principal;     // Reduce the loan balance by the paid principal
+                    monthly_interest = price * interest / 100;       // Calculate monthly interest
+                    // Determine the principal to pay for this month                
+                    if (i%3 == 0)
+                        principal = monthly_principal * 3;
+                    else if (i%3 == 1 && i == duration)
+                        principal = monthly_principal;                        
+                    else if (i%3 == 2 && i == duration)
+                        principal = monthly_principal * 2;
+                    else principal = monthly_principal * 0;
+                    total = principal + monthly_interest;  // Calculate total payment for the month
+                    // Apply alternating row colors
+                    if (i%2 != 0)
+                        document.write(`<tr class="bg-color">`);
+                    else document.write(`<tr>`);
+                    // Generate table row for the current month
+                    document.write(`<td>${i}</td>`);
+                    document.write(`<td>$${principal.toFixed(2)}</td>`);
+                    document.write(`<td>$${monthly_interest.toFixed(2)}</td>`);
+                    document.write(`<td>$${total.toFixed(2)}</td>`);
+                    document.write(`<td>${day}-${month}-${year}</td></tr>`);
+                    total_interest += monthly_interest;  // Accumulate total interest
+                    month++;   // Move to the next month
+                }
+                // Display total interest paid
+                document.write(`<tr><td colspan="2">Total interest : $${total_interest.toFixed(2)}</td>`);
+                document.write(`<!-- <td></td> --></tr>`);
+                // Display total money paid
+                document.write(`<tr><td colspan="2">Total money : $${(total_interest + captial).toFixed(2)}</td>`);
+                document.write(`<!-- <td></td> --></tr>`);
+            </script>
+        </table>
+    </body>
+    </html>
+</body>
+</html>

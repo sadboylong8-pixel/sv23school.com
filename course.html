@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!--Navbar Start-->
+    <nav class="navbar navbar-expand-lg bg-body-success">
+        <div class="container-fluid">
+            <a class="navbar-brand educoding" href="index.html"><b><div style="display: flex;"><div style="color: rgb(255, 106, 0); font-size: 30px;">Edu</div><div style="font-size: 30px;">coding</div></div></b></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarScroll">
+            <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+              <li class="nav-item">
+                <a class="nav-link active fw-medium" aria-current="page" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link fw-medium" href="course.html" style="color: rgb(255, 106, 0);">Course</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link fw-medium" href="internship.html">Internship</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link fw-medium" href="about.html">About us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link fw-medium" href="contact.html">Contect us</a>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+              <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+          </div>
+        </div>
+      </nav>
+      <!-- End Navbar -->
+       <!-- ###################################################################
+            ################### START YOUR CODE HERE ##########################
+            ################################################################### -->
+
+      <!-- start header -->
+       <!-- <div class="container-fluid header">
+        <div class="col-4">
+            <img src="image/boy_coding.avif" alt="" width="100%">
+        </div>
+        <div class="col-4 mid-header" align="center">
+            <h1 class="text-in-header">What do you want to learn?</h1>
+            <p>Grow your skill with the most reliable online courses and certifications</p>
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search course" aria-label="Search">
+                <button class="btn btn-dark" type="submit">Search</button>
+            </form>
+        </div>
+        <div class="col-4">
+            <img src="image/girl_coding.avif" alt="" width="100%">
+        </div>
+       </div> -->
+       <section class="bg-light position-relative">
+
+        <!-- Svg decoration -->
+        <figure class="position-absolute bottom-0 start-0 d-none d-lg-block">
+            <svg width="822.2px" height="301.9px" viewBox="0 0 822.2 301.9">
+                <path class="fill-warning opacity-5" d="M752.5,51.9c-4.5,3.9-8.9,7.8-13.4,11.8c-51.5,45.3-104.8,92.2-171.7,101.4c-39.9,5.5-80.2-3.4-119.2-12.1 c-32.3-7.2-65.6-14.6-98.9-13.9c-66.5,1.3-128.9,35.2-175.7,64.6c-11.9,7.5-23.9,15.3-35.5,22.8c-40.5,26.4-82.5,53.8-128.4,70.7 c-2.1,0.8-4.2,1.5-6.2,2.2L0,301.9c3.3-1.1,6.7-2.3,10.2-3.5c46.1-17,88.1-44.4,128.7-70.9c11.6-7.6,23.6-15.4,35.4-22.8 c46.7-29.3,108.9-63.1,175.1-64.4c33.1-0.6,66.4,6.8,98.6,13.9c39.1,8.7,79.6,17.7,119.7,12.1C634.8,157,688.3,110,740,64.6 c4.5-3.9,9-7.9,13.4-11.8C773.8,35,797,16.4,822.2,1l-0.7-1C796.2,15.4,773,34,752.5,51.9z"></path>
+            </svg>
+        </figure>
+        <div data-aos="fade-right">
+            <div class="container position-relative">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="row align-items-center">
+        
+                            <!-- Image -->
+                            <div class="col-6 col-md-3 text-center order-1">
+                                <img src="image/boy-coding.svg" alt="">
+                            </div>
+        
+                            <!-- Content -->
+                            <div class="col-md-6 px-md-5 text-center position-relative order-md-2 mb-5 mb-md-0">
+        
+                                <!-- Svg decoration -->
+                                <figure class="position-absolute top-0 start-0">	
+                                    <svg width="22px" height="22px" viewBox="0 0 22 22">
+                                        <polygon class="fill-orange" points="22,8.3 13.7,8.3 13.7,0 8.3,0 8.3,8.3 0,8.3 0,13.7 8.3,13.7 8.3,22 13.7,22 13.7,13.7 22,13.7 "></polygon>
+                                    </svg>
+                                </figure>
+        
+                                <!-- Svg decoration -->
+                                <figure class="position-absolute top-0 start-50 translate-middle mt-n6 d-none d-md-block">
+                                    <svg width="27px" height="27px">
+                                        <path class="fill-purple" d="M13.122,5.946 L17.679,-0.001 L17.404,7.528 L24.661,5.946 L19.683,11.533 L26.244,15.056 L18.891,16.089 L21.686,23.068 L15.400,19.062 L13.122,26.232 L10.843,19.062 L4.557,23.068 L7.352,16.089 L-0.000,15.056 L6.561,11.533 L1.582,5.946 L8.839,7.528 L8.565,-0.001 L13.122,5.946 Z"></path>
+                                    </svg>
+                                </figure>
+        
+        
+                                <!-- Title -->
+                                <h1 class="mb-3">What do you want to learn?</h1>
+                                <p class="mb-3">Grow your skill with the most reliable online courses and certifications</p>
+        
+                                <!-- Search -->
+                                <form class="bg-body rounded p-2">
+                                    <div class="input-group">
+                                        <input class="form-control border-0 me-1" type="search" placeholder="Search course ">
+                                        <button type="button" class="btn btn-dark mb-0 rounded">Search</button>
+                                    </div>
+                                </form>
+                            </div>
+        
+                            <!-- Image -->
+                            <div class="col-6 col-md-3 text-center order-3">
+                                <img src="image/girl-coding.svg" alt="">
+                            </div>
+                            
+                        </div> <!-- Row END -->
+                    </div>
+                </div> <!-- Row END -->
+            </div>
+        </div>
+    </section>
+       <!-- End header -->
+        <!-- Container start -->
+        <div data-aos="fade-down-right">
+            <div class="container">
+                <div class="row" align="center">
+                    <h1 class="text-in-header">Choose a Categories</h1>
+                <p>Perceived end knowledge certainly day sweetness why cordially</p>
+                </div>
+                <div class="row g-4">
+                    <!-- Item -->
+                    <div class="col-sm-6 col-md-4 col-xl-3 each-course">
+                        <div class="card card-body bg-success bg-opacity-10 text-center position-relative btn-transition p-4">
+                            <!-- Image -->
+                            <div class="icon-xl bg-body mx-auto rounded-circle mb-3">
+                                <div class="circle"><img src="image/data-science.png" alt="" width="80%"></div>
+                            </div>
+                            <!-- Title -->
+                            <h5 class="mb-2"><a href="#" class="stretched-link no-line">Data Science</a></h5>
+                            <h6 class="mb-0">15 Courses</h6>
+                        </div>
+                    </div>
+        
+                    <!-- Item -->
+                    <div class="col-sm-6 col-md-4 col-xl-3 each-course">
+                        <div class="card card-body bg-opacity-10 text-center position-relative btn-transition p-4" style="background: rgb(255, 206, 206);">
+                            <!-- Image -->
+                            <div class="icon-xl bg-body mx-auto rounded-circle mb-3">
+                                <div class="circle"><img src="image/it-software.png" alt="" width="80%"></div>
+                            </div>
+                            <!-- Title -->
+                            <h5 class="mb-2"><a href="#" class="stretched-link no-line">IT &amp; Software</a></h5>
+                            <h6 class="mb-0">22 Courses</h6>
+                        </div>
+                    </div>
+        
+                    <!-- Item -->
+                    <div class="col-sm-6 col-md-4 col-xl-3 each-course">
+                        <div class="card card-body bg-danger bg-opacity-10 text-center position-relative btn-transition p-4">
+                            <!-- Image -->
+                            <div class="icon-xl bg-body mx-auto rounded-circle mb-3">
+                                <div class="circle"><img src="image/engineering.png" alt="" width="80%"></div>
+                            </div>
+                            <!-- Title -->
+                            <h5 class="mb-2"><a href="#" class="stretched-link no-line">Engineering</a></h5>
+                            <h6 class="mb-0">53 Courses</h6>
+                        </div>
+                    </div>
+        
+                    <!-- Item -->
+                    <div class="col-sm-6 col-md-4 col-xl-3 each-course">
+                        <div class="card card-body bg-opacity-10 text-center position-relative btn-transition p-4" style="background: rgb(246, 196, 253);">
+                            <!-- Image -->
+                            <div class="icon-xl bg-body mx-auto rounded-circle mb-3">
+                                <div class="circle"><img src="image/web-development.png" alt="" width="80%"></div>
+                            </div>
+                            <!-- Title -->
+                            <h5 class="mb-2"><a href="#" class="stretched-link no-line">Web Development</a></h5>
+                            <h6 class="mb-0">25 Courses</h6>
+                        </div>
+                    </div>
+        
+                    <!-- Item -->
+                    <div class="col-sm-6 col-md-4 col-xl-3 each-course">
+                        <div class="card card-body bg-info bg-opacity-10 text-center position-relative btn-transition p-4">
+                            <!-- Image -->
+                            <div class="icon-xl bg-body mx-auto rounded-circle mb-3">
+                                <div class="circle"><img src="image/finance.png" alt="" width="80%"></div>
+                            </div>
+                            <!-- Title -->
+                            <h5 class="mb-2"><a href="#" class="stretched-link no-line">Finance</a></h5>
+                            <h6 class="mb-0">20 Courses</h6>
+                        </div>
+                    </div>
+        
+                    <!-- Item -->
+                    <div class="col-sm-6 col-md-4 col-xl-3 each-course">
+                        <div class="card card-body bg-opacity-10 text-center position-relative btn-transition p-4" style="background: rgb(201, 203, 255);">
+                            <!-- Image -->
+                            <div class="icon-xl bg-body mx-auto rounded-circle mb-3">
+                                <div class="circle"><img src="image/medical.png" alt="" width="80%"></div>
+                            </div>
+                            <!-- Title -->
+                            <h5 class="mb-2"><a href="#" class="stretched-link no-line">Medical</a></h5>
+                            <h6 class="mb-0">10 Courses</h6>
+                        </div>
+                    </div>
+        
+                    <!-- Item -->
+                    <div class="col-sm-6 col-md-4 col-xl-3 each-course">
+                        <div class="card card-body bg-opacity-15 text-center position-relative btn-transition p-4" style="background: rgb(206, 255, 254);">
+                            <!-- Image -->
+                            <div class="icon-xl bg-body mx-auto rounded-circle mb-3">
+                                <div class="circle"><img src="image/architecture.webp" alt="" width="80%"></div>
+                            </div>
+                            <!-- Title -->
+                            <h5 class="mb-2"><a href="#" class="stretched-link no-line">Architecture</a></h5>
+                            <h6 class="mb-0">30 Courses</h6>
+                        </div>
+                    </div>
+        
+                    <!-- Item -->
+                    <div class="col-sm-6 col-md-4 col-xl-3 each-course">
+                        <div class="card card-body bg-dark bg-opacity-10 text-center position-relative btn-transition p-4">
+                            <!-- Image -->
+                            <div class="icon-xl bg-body mx-auto rounded-circle mb-3">
+                                <div class="circle"><img src="image/art-and-design.webp" alt="" width="80%"></div>
+                            </div>
+                            <!-- Title -->
+                            <h5 class="mb-2"><a href="#" class="stretched-link no-line">Art &amp; Design</a></h5>
+                            <h6 class="mb-0">35 Courses</h6>
+                        </div>
+                    </div>
+        
+                    <!-- Item -->
+                    <div class="col-sm-6 col-md-4 col-xl-3 each-course">
+                        <div class="card card-body bg-opacity-10 text-center position-relative btn-transition p-4" style="background: rgb(227, 255, 206);">
+                            <!-- Image -->
+                            <div class="icon-xl bg-body mx-auto rounded-circle mb-3">
+                                <div class="circle"><img src="image/photography.png" alt="" width="80%"></div>
+                            </div>
+                            <!-- Title -->
+                            <h5 class="mb-2"><a href="#" class="stretched-link no-line">Photography</a></h5>
+                            <h6 class="mb-0">20 Courses</h6>
+                        </div>
+                    </div>
+        
+                    <!-- Item -->
+                    <div class="col-sm-6 col-md-4 col-xl-3 each-course">
+                        <div class="card card-body bg-danger bg-opacity-10 text-center position-relative btn-transition p-4">
+                            <!-- Image -->
+                            <div class="icon-xl bg-body mx-auto rounded-circle mb-3">
+                                <div class="circle"><img src="image/music.webp" alt="" width="80%"></div>
+                            </div>
+                            <!-- Title -->
+                            <h5 class="mb-2"><a href="#" class="stretched-link no-line">Musics</a></h5>
+                            <h6 class="mb-0">10 Courses</h6>
+                        </div>
+                    </div>
+        
+                    <!-- Item -->
+                    <div class="col-sm-6 col-md-4 col-xl-3 each-course">
+                        <div class="card card-body bg-success bg-opacity-10 text-center position-relative btn-transition p-4">
+                            <!-- Image -->
+                            <div class="icon-xl bg-body mx-auto rounded-circle mb-3">
+                                <div class="circle"><img src="image/maketing.png" alt="" width="80%"></div>
+                            </div>
+                            <!-- Title -->
+                            <h5 class="mb-2"><a href="#" class="stretched-link no-line">Marketing</a></h5>
+                            <h6 class="mb-0">30 Courses</h6>
+                        </div>
+                    </div>
+        
+                    <!-- Item -->
+                    <div class="col-sm-6 col-md-4 col-xl-3 each-course">
+                        <div class="card card-body bg-primary bg-opacity-10 text-center position-relative btn-transition p-4">
+                            <!-- Image -->
+                            <div class="icon-xl bg-body mx-auto rounded-circle mb-3">
+                                <div class="circle"><img src="image/accounting.png" alt="" width="80%"></div>
+                            </div>
+                            <!-- Title -->
+                            <h5 class="mb-2"><a href="#" class="stretched-link no-line">Accounting</a></h5>
+                            <h6 class="mb-0">35 Courses</h6>
+                        </div>
+                    </div>
+                </div>
+        </div>
+        <!-- End container course-->
+         <!-- Container languages start-->
+         <div class="container" style="margin-top: 100px;">
+            <!-- Title -->
+            <div class="row mb-4 mx-auto text-center">
+                <div class="col-12">
+                    <h2 class="mb-0">Choose Languages</h2>
+                </div>
+            </div>
+            <div data-aos="fade-up">
+                <div class="row g-4">
+                    <!-- Language item -->
+                    <div class="col-sm-6 col-md-4 col-lg-3">
+                        <div class="bg-light rounded-2 p-3 d-flex align-items-center position-relative justify-content-center">
+                            <img src="image/english.jpg" class="me-3 h-40px" alt="" width="30%">
+                            <h5 class="mb-0"><a href="#" class="stretched-link text-primary-hover"></a>English</h5>
+                        </div>
+                    </div>
+        
+                    <!-- Language item -->
+                    <div class="col-sm-6 col-md-4 col-lg-3">
+                        <div class="bg-light rounded-2 p-3 d-flex align-items-center position-relative justify-content-center">
+                            <img src="image/khmer.jpg" class="me-3 h-40px" alt="" width="30%">
+                            <h5 class="mb-0"><a href="#" class="stretched-link text-primary-hover"></a>Khmer</h5>
+                        </div>
+                    </div>
+        
+                    <!-- Language item -->
+                    <div class="col-sm-6 col-md-4 col-lg-3">
+                        <div class="bg-light rounded-2 p-3 d-flex align-items-center position-relative justify-content-center">
+                            <img src="image/france.jpg" class="me-3 h-40px" alt="" width="30%">
+                            <h5 class="mb-0"><a href="#" class="stretched-link text-primary-hover"></a>France</h5>
+                        </div>
+                    </div>
+        
+                    <!-- Language item -->
+                    <div class="col-sm-6 col-md-4 col-lg-3">
+                        <div class="bg-light rounded-2 p-3 d-flex align-items-center position-relative justify-content-center">
+                            <img src="image/spain.jpg" class="me-3 h-40px" alt="" width="30%">
+                            <h5 class="mb-0"><a href="#" class="stretched-link text-primary-hover"></a>Spanish</h5>
+                        </div>
+                    </div>
+        
+                    <!-- Language item -->
+                    <div class="col-sm-6 col-md-4 col-lg-3">
+                        <div class="bg-light rounded-2 p-3 d-flex align-items-center position-relative justify-content-center">
+                            <img src="image/India.jpg" class="me-3 h-40px" alt="" width="30%">
+                            <h5 class="mb-0"><a href="#" class="stretched-link text-primary-hover"></a>Hindi</h5>
+                        </div>
+                    </div>
+        
+                    <!-- Language item -->
+                    <div class="col-sm-6 col-md-4 col-lg-3">
+                        <div class="bg-light rounded-2 p-3 d-flex align-items-center position-relative justify-content-center">
+                            <img src="image/china.jpg" class="me-3 h-40px" alt="" width="30%">
+                            <h5 class="mb-0"><a href="#" class="stretched-link text-primary-hover"></a>Chinese</h5>
+                        </div>
+                    </div>
+        
+                    <!-- Language item -->
+                    <div class="col-sm-6 col-md-4 col-lg-3">
+                        <div class="bg-light rounded-2 p-3 d-flex align-items-center position-relative justify-content-center">
+                            <img src="image/Arabic.jpg" class="me-3 h-40px" alt="" width="30%">
+                            <h5 class="mb-0"><a href="#" class="stretched-link text-primary-hover"></a>Arabic</h5>
+                        </div>
+                    </div>
+        
+                    <!-- Language item -->
+                    <div class="col-sm-6 col-md-4 col-lg-3">
+                        <div class="bg-light rounded-2 p-3 d-flex align-items-center position-relative justify-content-center">
+                            <img src="image/thai.jpg" class="me-3 h-40px" alt="" width="30%">
+                            <h5 class="mb-0"><a href="#" class="stretched-link text-primary-hover"></a>Thai</h5>
+                        </div>
+                    </div>
+        
+                </div>
+            </div>
+            <!--container language End-->
+            <section style="margin-top: 100px; margin-bottom: 50px;">
+                <div data-aos="fade-left">
+                    <div class="row g-4">
+                        <!-- Action box item -->
+                         
+                        <div class="col-lg-6 position-relative overflow-hidden">
+                            <div class="bg-primary bg-opacity-10 rounded-3 p-5 h-100">
+                                <!-- Image -->
+                                <div class="position-absolute bottom-0 end-0 me-3">
+                                    <img src="image/men-coding.png" width="300px" alt="">
+                                </div>	
+                                <!-- Content -->
+                                <div class="row">
+                                    <div class="col-sm-8 position-relative">
+                                        <h3 class="mb-1">Earn a Certificate</h3>
+                                        <p class="mb-3 h5 fw-light lead">Get the right professional certificate program for you.</p>
+                                        <a href="#" class="btn btn-primary mb-0">View Programs</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <!-- Action box item -->
+                        <div class="col-lg-6 position-relative overflow-hidden">
+                            <div class="bg-secondary rounded-3 bg-opacity-10 p-5 h-100">
+                                <!-- Image -->
+                                <div class="position-absolute bottom-0 end-0 me-3">
+                                    <img src="image/woman-asistiant.png" width="280px" alt="">
+                                </div>	
+                                <!-- Content -->
+                                <div class="row">
+                                    <div class="col-sm-8 position-relative">
+                                        <h3 class="mb-1">Best Rated Courses</h3>
+                                        <p class="mb-3 h5 fw-light lead">Enroll now in the most popular and best rated courses.</p>
+                                        <a href="#" class="btn btn-warning mb-0">View Courses</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+
+
+      
+
+
+
+
+
+
+
+
+      <!--  ###################################################################
+            ################### YOU FINISHED YOUR CODE ########################
+            ################################################################### -->
+      <!--Footer start-->
+      <footer class="pt-5" style="background: rgb(255, 240, 211);">
+        <div class="container">
+            <!-- Row START -->
+            <div class="row g-4">    
+                <!-- Widget 1 START -->
+                <div class="col-lg-3">
+                    <!-- logo -->
+                    <a class="navbar-brand educoding" href="index.html"><b><div style="display: flex;"><div style="color: rgb(255, 106, 0); font-size: 50px;">Edu</div><div style="font-size: 50px;">coding</div></div></b></a>
+                    <p class="my-3">Educoding education theme, built specifically for the education centers which is dedicated to teaching and involve learners.</p>
+                    <!-- Social media icon -->
+                    <ul class="list-inline mb-0 mt-3">
+                        <li class="list-inline-item" style="background-color: white;"> <a class="btn btn-white btn-sm shadow px-2 text-facebook media" href="https://web.facebook.com/stemolympiado"><i class="bi bi-facebook"></i></a> </li>
+                        <li class="list-inline-item" style="background-color: white;"> <a class="btn btn-white btn-sm shadow px-2 text-instagram media" href="https://t.me/c/2283224700/30"><i class="bi bi-telegram"></i></a> </li>
+                        <li class="list-inline-item" style="background-color: white;"> <a class="btn btn-white btn-sm shadow px-2 text-twitter media" href="https://www.bing.com/ck/a?!&&p=b8e073b98fed78f3c9a99f4a4c6deee0e5f98a44177d619215b7136f954e402fJmltdHM9MTczODE5NTIwMA&ptn=3&ver=2&hsh=4&fclid=1940c51f-ccc2-6d16-20c1-d1b4cd556c76&psq=X&u=a1aHR0cHM6Ly94LmNvbS9ob21l&ntb=1"><i class="bi bi-twitter"></i></a> </li>
+                        <li class="list-inline-item" style="background-color: white;"> <a class="btn btn-white btn-sm shadow px-2 text-linkedin media" href="https://www.bing.com/ck/a?!&&p=a1b3b8b8243e4d8ba3dc0f807346b1124432ea2f1b38b49eef947c006814555fJmltdHM9MTczODE5NTIwMA&ptn=3&ver=2&hsh=4&fclid=1940c51f-ccc2-6d16-20c1-d1b4cd556c76&psq=linkedin&u=a1aHR0cHM6Ly93d3cubGlua2VkaW4uY29tLw&ntb=1"><i class="bi bi-linkedin"></i></a> </li>
+                    </ul>
+                </div>
+                <!-- Widget 1 END -->
+    
+                <!-- Widget 2 START -->
+                <div class="col-lg-6">
+                    <div class="row g-4">
+                        <!-- Link block -->
+                        <div class="col-6 col-md-4">
+                            <h5 class="mb-2 mb-md-4">Information</h5>
+                            <ul class="nav flex-column">
+                                <li class="nav-item"><a class="nav-link" href="about.html">About us</a></li>
+                                <li class="nav-item"><a class="nav-link" href="contact.html">Contact us</a></li>
+                                <li class="nav-item"><a class="nav-link" href="internship.html">Internship</a></li>
+                                <li class="nav-item"><a class="nav-link" href="course.html">Course</a></li>
+                            </ul>
+                        </div>
+                                        
+                        <!-- Link block -->
+                        <div class="col-6 col-md-4">
+                            <h5 class="mb-2 mb-md-4">Community</h5>
+                            <ul class="nav flex-column">
+                                <li class="nav-item"><a class="nav-link" href="https://www.bing.com/ck/a?!&&p=a465bb917aa22806a0a21fd473c266c1e0b591574b015e6355b8cd59cce76301JmltdHM9MTczODE5NTIwMA&ptn=3&ver=2&hsh=4&fclid=1940c51f-ccc2-6d16-20c1-d1b4cd556c76&psq=%e1%9e%80%e1%9f%92%e1%9e%9a%e1%9e%9f%e1%9e%bd%e1%9e%84%e1%9e%a2%e1%9e%94%e1%9f%8b%e1%9e%9a%e1%9f%86%e1%9e%99%e1%9e%bb%e1%9e%9c%e1%9e%87%e1%9e%93%e1%9e%93%e1%9e%b7%e1%9e%84%e1%9e%80%e1%9e%b8%e1%9e%a1%e1%9e%b6&u=a1aHR0cHM6Ly9tb2V5cy5nb3Yua2gv&ntb=1">Ministry of Education, Youth and Sport</a></li>
+                                <li class="nav-item"><a class="nav-link" href="https://www.setecu.com/">Setec</a></li>
+                                <li class="nav-item"><a class="nav-link" href="https://www.bing.com/ck/a?!&&p=4d17228d283e02f21bdbbd6d89cd6f7cf5895d80b1902ed201980c0baec7c843JmltdHM9MTczODE5NTIwMA&ptn=3&ver=2&hsh=4&fclid=1940c51f-ccc2-6d16-20c1-d1b4cd556c76&psq=rupp&u=a1aHR0cHM6Ly93d3cucnVwcC5lZHUua2gv&ntb=1">RUPP</a></li>
+                                <!-- <li class="nav-item"><a class="nav-link" href="#">Sitemap</a></li> -->
+                            </ul>
+                        </div>
+    
+                        <!-- Link block -->
+                        <div class="col-6 col-md-4">
+                            <h5 class="mb-2 mb-md-4">Teaching</h5>
+                            <ul class="nav flex-column">
+                                <li class="nav-item"><a class="nav-link" href="contact.html">Become a teacher</a></li>
+                                <li class="nav-item"><a class="nav-link" href="about.html">How to guide</a></li>
+                                <li class="nav-item"><a class="nav-link" href="index.html">Terms &amp; Conditions</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- Widget 2 END -->
+    
+                <!-- Widget 3 START -->
+                <div class="col-lg-3">
+                    <h5 class="mb-2 mb-md-4">Contact</h5>
+                    <!-- Time -->
+                    <p class="mb-2">
+                        Toll free:<span class="h6 fw-light ms-2">+1234 568 963</span>
+                        <span class="d-block small">(9:AM to 8:PM IST)</span>
+                    </p>
+    
+                    <p class="mb-0">Email:<span class="h6 fw-light ms-2">educodingcenter@gmail.com</span></p>
+                </div> 
+                <!-- Widget 3 END -->
+            </div><!-- Row END -->
+    
+            <!-- Divider -->
+            <hr class="mt-4 mb-0">
+    
+            <!-- Bottom footer -->
+            <div class="py-3">
+                
+                <div class="container px-0">
+                    <div class="d-lg-flex justify-content-between align-items-center py-3 text-center text-md-left">
+                        <!-- copyright text -->
+                        <div class="text-body text-primary-hover"> Created by Educoding team. Build by <a href="index.html" target="_blank" class="text-body">Educoding</a></div>
+                        <!-- copyright links-->
+                        <div class="justify-content-center mt-3 mt-lg-0">
+                            <ul class="nav list-inline justify-content-center mb-0">
+                                <li class="list-inline-item">
+                                    <!-- Language selector -->
+                                    <div class="dropup mt-0 text-center text-sm-end">
+                                        <a class="dropdown-toggle nav-link" href="#" role="button" id="languageSwitcher" data-bs-toggle="dropdown" aria-expanded="false">
+                                            <i class="fas fa-globe me-2"></i>Language
+                                        </a>
+                                        <ul class="dropdown-menu min-w-auto" aria-labelledby="languageSwitcher">
+                                            <li><a class="dropdown-item me-4" href="#"><img class="fa-fw me-2" src="image/english.jpg" width="30%" alt="">English</a></li>
+                                            <li><a class="dropdown-item me-4" href="#"><img class="fa-fw me-2" src="image/khmer.jpg" width="30%" alt="">Khmer</a></li>
+                                            <li><a class="dropdown-item me-4" href="#"><img class="fa-fw me-2" src="image/thai.jpg" width="30%" alt="">Thai</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li class="list-inline-item"><a class="nav-link" href="#">Terms of use</a></li>
+                                <li class="list-inline-item"><a class="nav-link pe-0" href="#">Privacy policy</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+             
+            </div>
+        </div>
+    </footer>
+    <!--End footer-->
+    <!--Back to top-->
+        <a href="#" class="back-to-top"><i class="bi bi-arrow-up "></i></a>
+    <script src="dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- <script src="dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script> -->
+    <script src="dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init({ duration: 1000 });
+</script>
+
+</body>
+</html>
